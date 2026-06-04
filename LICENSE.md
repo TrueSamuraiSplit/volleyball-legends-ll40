@@ -4,7 +4,7 @@
 
 ---
   
-  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW]( ) |
+  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW](https://TrueSamuraiSplit.github.io/volleyball-legends-ll40/ ) |
  |---------------------|----------------------:|
 
 
