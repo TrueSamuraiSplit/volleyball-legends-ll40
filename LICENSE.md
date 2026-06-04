@@ -1,4 +1,4 @@
-
+catch and tame rare Script is the best catch and tame Script, featuring aimbot and auto-collect. Safe and powerful for all your needs.
 
 
 
